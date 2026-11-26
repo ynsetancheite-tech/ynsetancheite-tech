@@ -1,0 +1,16 @@
+SITE YNS ÉTANCHÉITÉ — CONTENU DU DOSSIER
+=========================================
+
+public/                      → le site (toutes les pages, images, styles)
+netlify/functions/           → le programme de l'assistant IA (côté serveur)
+netlify.toml                 → réglages d'hébergement Netlify
+
+Ne modifiez pas l'organisation des dossiers : Netlify en a besoin telle quelle.
+
+Remplacer une photo : déposez votre photo dans public/images/ avec EXACTEMENT
+le même nom de fichier (ex. metier-etancheite.jpg), format paysage, 1600 px de large conseillé.
+
+Pour toute modification de texte, demandez à Claude : le site est généré
+automatiquement, une modification à la main serait écrasée à la prochaine mise à jour.
+
+Mise en ligne : voir le guide envoyé avec ce dossier (GitHub + Netlify + OVHcloud).
