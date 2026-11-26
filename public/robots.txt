@@ -3,4 +3,4 @@ Allow: /
 Disallow: /merci.html
 Disallow: /realisation-modele.html
 
-Sitemap: https://www.yns-etancheite.fr/sitemap.xml
+Sitemap: https://yns-etancheite.fr/sitemap.xml
