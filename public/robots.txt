@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /merci.html
-Disallow: /realisation-modele.html
 
 Sitemap: https://yns-etancheite.fr/sitemap.xml
